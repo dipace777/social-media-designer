@@ -1,0 +1,4 @@
+interface:
+  display_name: Social Media Designer
+  short_description: Create and adapt brand-aware social media artwork
+  default_prompt: Design a platform-ready social media post from my brief.
